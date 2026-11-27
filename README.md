@@ -2,7 +2,7 @@
 
 **A free, open-source Claude skill that checks your Kindle eBook or KDP paperback before you upload it, so it passes Amazon's review the first time.**
 
-Built from real publishing work: a Kindle book that went live, a draw-in book that KDP blocked as "unsuited to Kindle", and a coloring paperback prepared to print spec. Every rule here is summarized from Amazon KDP's own help pages, with the topic IDs listed so you can check them yourself.
+Every rule here is summarized from Amazon KDP's own help pages and Terms and Conditions, with the topic IDs listed so you can check them yourself. It also includes a mandatory pre-submission gate and account-risk rules for avoiding "disappointing customer experience" rejections.
 
 ---
 
@@ -13,6 +13,9 @@ Built from real publishing work: a Kindle book that went live, a draw-in book th
 - **Critical formatting issues** that pull a book from sale: forced colors, inline page numbers, cut-off tables
 - Print files rejected for **margins, bleed, spine width or cover size**
 - Titles that **lock** 72 hours after publishing with a typo in them
+- **Author names** in the KDP form that don't match the cover and title page
+- Children's books with a **reading age** outside KDP's ranges (0-2, 3-5, 6-8, 9-12)
+- **Padded or repetitive** coloring and activity books, and **upscaled low-resolution** art
 - Missing or wrong **AI-generated content** disclosure
 - Covers or ads that break Amazon's **trademark and badge** rules
 
@@ -31,6 +34,10 @@ Built from real publishing work: a Kindle book that went live, a draw-in book th
 | 8. Listing and pricing | Form fields, royalties, ISBN, weekly submission limits |
 | Setup and timelines | ISBN and imprint rules, review times, what locks after publishing |
 | Trademarks and badges | "Available at Amazon" badge rules |
+| KDP Help Center rules | Metadata, reading ages, low-content vs activity books, bonus content, paperback covers, print review fixes, IP rights |
+| Terms and Conditions | One account, rights warranties, royalties at risk, confidentiality, KDP Select |
+| Account-risk rules | What to do after a rejection |
+| Pre-submission gate | 9 yes/no checks before calling a book ready |
 
 ## Install
 
@@ -73,6 +80,14 @@ KDP help topics summarized (check the live page at `kdp.amazon.com/en_US/help/to
 | Timelines | G202173620 |
 | ISBN and Imprint | G201834170 |
 | Trademark Usage Guidelines | G9WES4WJAC3GUVSV |
+| Metadata Guidelines for Books | G201097560 |
+| Intellectual Property Rights FAQ | G200672400 |
+| Bonus Content | G202018960 |
+| KDP Categories | G200652170 |
+| Low-Content Books | GGE5T76TWKA85DJM |
+| Create a Paperback Cover | G201953020 |
+| Fix Paperback and Hardcover Formatting Issues | G201834260 |
+| KDP Terms and Conditions | kdp.amazon.com/terms-and-conditions |
 
 Advice from third-party sites is marked **"verify"** inside the skill.
 

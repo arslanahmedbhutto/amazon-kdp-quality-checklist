@@ -5,10 +5,10 @@ description: "Use when creating, formatting or reviewing a Kindle eBook or paper
 
 # KDP eBook Quality Checklist
 
-Sources read: KDP Guide to Kindle Content Quality (G200952510), Content Guidelines (G200672390), eBook Manuscript Formatting Guide (G200645680), Paperback Submission Guidelines (G201857950), Book setup (G202172740), Timelines (G202173620), ISBN and Imprint (G201834170), Trademark Usage (G9WES4WJAC3GUVSV), all at kdp.amazon.com/en_US/help/topic/<id>. Third-party guides (a SellerSprite article; a Medium "13 step guide" that could not be opened and was known only from a short summary) are marked "verify": KDP pages are authoritative. Re-check the live KDP page if a decision is borderline, since rules change.
+Sources read: KDP Guide to Kindle Content Quality (G200952510), Content Guidelines (G200672390), eBook Manuscript Formatting Guide (G200645680), Paperback Submission Guidelines (G201857950), Book setup (G202172740), Timelines (G202173620), ISBN and Imprint (G201834170), Trademark Usage (G9WES4WJAC3GUVSV), Metadata Guidelines for Books (G201097560), IP Rights FAQ (G200672400), Bonus Content (G202018960), KDP Categories (G200652170), Low-Content Books (GGE5T76TWKA85DJM), Create a Paperback Cover (G201953020), Fix Paperback and Hardcover Formatting Issues (G201834260), all at kdp.amazon.com/en_US/help/topic/<id>. Third-party guides (a SellerSprite article; a Medium "13 step guide" that could not be opened and was known only from a short summary) are marked "verify": KDP pages are authoritative. Re-check the live KDP page if a decision is borderline, since rules change.
 
 ## Step 1: Is the book suited to Kindle at all?
-Kindle is a reflowable, text-first format. These are NOT suited and may be rejected or removed (KDP blocked a draw-in activity book with this reasoning):
+Kindle is a reflowable, text-first format. These are NOT suited and may be rejected or removed:
 - Books whose main purpose is to let the reader write or color on the pages: puzzle books, blank journals, pattern books, coloring books, drawing/draw-in activity books
 - Facing-page translations
 Route these to **paperback** (PDF interior, bleed, wraparound cover) and do NOT make a Kindle edition of them.
@@ -57,8 +57,24 @@ KDP does not allow:
 - Titles implying a bundle/boxed set unless true; multi-work books must say "Collection"/"Compilation"/"Series" and list all works
 Always: keep original, add depth, avoid thin 30-short-item books if possible.
 
+### Coloring, activity and low-content paperbacks
+- **Never pad to reach the 24-page minimum.** Repeating the same activity, rating or blank page after every picture reads as filler. Every page must be unique, useful content.
+- **Enough unique art:** plan at least 30 to 50 different illustrations for a kids' coloring book. Below about 25 unique pages, do not publish; add art first.
+- **Not generic:** mass-produced AI art in a crowded theme (cute princesses, generic animals) looks like thousands of existing books. Give it a clear unique angle, a consistent original style and a real purpose (story, learning goal, skill level).
+- **Source and rights:** confirm where every image came from. Never use free printables, Pinterest pins or web images, even edited or upscaled ("content freely available on the web"). Confirm the image tool's license allows commercial use, and disclose AI images.
+- **Upscaled low-resolution art** can pass the 300 DPI check but still look soft; prefer art made at print size.
+- **Price must match value:** do not price a thin book like a full one.
+- **Before building, refuse to proceed** if the source has too little unique content; tell the user what is missing instead of making it fit the page count.
+
+### If a title is blocked for "disappointing customer experience"
+- The email cites the Terms and Conditions; KDP decides what it accepts "in our sole discretion" (Terms 5.1.3) and usually does not say which rule failed.
+- Reply only to ask which issue to fix, or to correct a genuine error. Do not resubmit the same or lightly changed content as a new title.
+- Two or more blocked titles raise account risk: Amazon may suspend or terminate an account if it has concerns about account activity (Terms 3). Slow down and only submit books with substantial original content.
+
 ## Step 5: Metadata, cover, links
 - Title/subtitle/series/edition must match the file and contain no URLs, keywords, genre labels, promotions, spelling errors or references to other books. Keywords and categories must match the content.
+- **Every author and contributor entered in KDP must also appear on the cover and title page**, and vice versa. Do not add a co-author only in the KDP form. Metadata must be current, complete and accurate (Terms 5.1.2).
+- KDP's own words: "The title, subtitle, author name, and series information on your cover should match the corresponding metadata fields" (Metadata Guidelines). Interior and cover must "exactly" match the book details, "including minor ones" (e.g. John T. Smith vs J.T. Smith), everywhere they appear: cover, title page, copyright page, headers (Fix Formatting Issues). A name listed only in the KDP form is a mismatch.
 - Cover: sharp, correct size (1600x2560 portrait recommended), not embedded in the manuscript, no ads or words like "free".
 - All TOC / Go To / NCX links must work and follow book order; no prohibited external links (non-Amazon eBook stores, data-collection forms, malicious/illegal). Don't put main content behind external links. Do not add disruptive TOC elements to inflate pages read.
 - Only supported languages; no unsupported characters (check for boxes/jumbled text in Previewer).
@@ -121,6 +137,79 @@ Timelines (estimates):
 - KDP Select renews every 90 days unless you opt out; Countdown Deals must be scheduled at least 24 hours ahead and run only on Amazon.com and Amazon.co.uk.
 - Royalties are paid about 60 days after month-end once the minimum threshold is met.
 
+## KDP Help Center rules (read live in November 2026)
+### Metadata Guidelines for Books (G201097560)
+- Title field: only the real title exactly as on the cover. Prohibited: repeated generic keywords ("notebook", "journal", "gifts", "books"), references to other titles/authors, unauthorized trademarks, implying someone contributed who did not, sales rank ("bestselling"), promotions ("free"), punctuation-only, placeholders ("unknown", "n/a", "none"), HTML.
+- Title + subtitle must be under 200 characters; subtitle follows the same rules. Print books must show the title on the front cover or spine.
+- Multiple stories in one book: title and cover must say "Collection", "Compilation" or "Series"; list every story in the metadata; series stories in order.
+- Series: low-content and public domain books cannot form a series.
+- Description must NOT contain: phone numbers, addresses, emails or URLs; reviews, quotes or testimonials; requests for reviews; ads or promotional material; time-sensitive info; price, availability or ordering info; spoilers; keyword lists.
+- Author: pen names allowed if they do not mislead; avoid names similar to popular authors. Contributors: only people who actually worked on that book; no keywords in contributor fields. Translations must credit translator and original author.
+- Publisher field (eBook): no other publishing company, no Amazon, Kindle or KDP, no websites.
+- Keywords: 2 to 3 word phrases that describe the book's central content; never other authors or books, "bestselling", "free", unrelated terms or HTML. KDP "does not tolerate" misleading keywords or categories.
+- Covers must not closely resemble another book's layout, color scheme, fonts or images.
+- ISBN required for paperback and hardcover except low-content books; an ISBN printed in the manuscript must match the one entered.
+### Reading age and categories (G200652170)
+- For Children's categories, the reading age MUST be one of: **0-2, 3-5, 6-8, 9-12**. Teen and YA: 13-17. Do not use ranges like "4-8" or "3-8". A children's book without a proper reading age may not appear in children's categories.
+- Pick up to 3 accurate categories; KDP may remove or change inaccurate ones.
+- Answer the "sexually explicit images or title" question; Yes removes the book from children's categories.
+### Low-content vs activity books (GGE5T76TWKA85DJM)
+- Low-content = minimal, repetitive pages meant to be filled in: notebooks, planners, journals, log books, coupon books, templates. You MUST tick the Low-content box for these or the book is rejected. They cannot use a free KDP ISBN, Expanded Distribution or series.
+- Coloring and puzzle books are NOT low-content: KDP expects activity books not to repeat the same content on each page. Children's books are not low-content.
+- Low-content and activity books (coloring, puzzles) may take 3 to 4 weeks to review.
+### Bonus content (G202018960)
+- Bonus content (previews, extra stories) goes at the END, is listed in the table of contents, and is no more than about 10% of the book. No disruptive links or promises of gifts or rewards. Translated content must be high quality, not machine generated.
+### Paperback cover (G201953020)
+- One PDF: back cover, spine and front cover as one image; recommended under 40 MB. Bleed 0.125 in on all outside edges. Spine width: white 0.002252 in/page, cream 0.0025, premium color 0.002347, standard color 0.002252.
+- Spine text only with at least 79 pages (80 in Cover Creator/Studio), 0.0625 in from spine edges; spine text on a thinner book gets the cover rejected.
+- Cover text at least 0.125 in inside the trim and at least 7 pt; no front or back text into the spine. Borders not recommended; if used, at least 0.25 in inside the trim.
+- Images at 100% size, flattened, at least 300 DPI; CMYK recommended; no spot colors, avoid mixing color spaces and embedded color profiles.
+- Barcode: KDP places it in a 2 x 1.2 in white box at the lower right of the back cover; keep that area empty.
+- Checklist: flatten transparencies, embed fonts, remove crop marks, color bars and template text, no file security.
+### Print review and common fixes (G201834260)
+- Two checks: the automatic Print Previewer (errors block submission; review every warning) and a MANUAL review after submission.
+- Images: "don't enlarge them because this will decrease the resolution". Upscaling small art does not create real detail; a manual reviewer can still see soft or blurry images. Make art at print size.
+- Blank pages: no more than 4 consecutive blank pages at the start or middle, no more than 10 at the end.
+- Page numbers sequential: even on left, odd on right. No template placeholder text anywhere.
+- Fonts must allow embedding; avoid variable fonts that print as Type 3; use static TTF/OTF.
+### IP rights (G200672400)
+- You must hold publishing rights for everything uploaded; uploading content you do not have rights to can mean rejection, removal, account impact and loss of royalties. A copyright page does not prove rights. KDP may ask for documentation and usually replies within 5 business days.
+- One account only: if a book was published through another KDP account, close or merge that account.
+
+## Account-risk rules
+- After ANY block, do not submit another book in the same niche or with the same kind of content for several weeks. Change direction.
+- After two or more blocks, pause new submissions and reply to KDP asking which part caused the issue before trying again.
+- AI-illustrated children's books (princess, animals, bedtime) are among the most crowded and most scrutinized KDP categories. Treat them as high risk even with an original story: art must be high resolution, consistent (same character look on cover and inside), and clearly better than mass-produced books.
+- Never "rescue" weak source material with layout work. If the art is low resolution, inconsistent, or contains garbled or extra text, the art must be redone, not upscaled or cropped.
+- Strongest path for a new or flagged account: original, text-based, genuinely useful books (guides, how-to, workbooks for a real need).
+
+## Mandatory pre-submission gate (answer every line YES before telling the user a book is ready)
+1. Enough original, substantial content that a buyer would not feel shortchanged? No padding or repeated pages?
+2. Right format (Kindle eBook vs paperback) for the book type?
+3. Every name in KDP's Author and Contributor fields appears on the cover AND title page, spelled exactly the same? No extra names?
+4. Title and subtitle identical on the cover, title page and KDP form; under 200 characters; no banned words?
+5. Reading age is one of KDP's ranges (0-2, 3-5, 6-8, 9-12, 13-17)?
+6. All images made at 300+ DPI at their printed size (not upscaled), consistent, with no text baked into pictures?
+7. Rights confirmed for all text and images; AI-generated content disclosed?
+8. Description accurate, with no URLs, reviews, prices or promotions; keywords and categories accurate?
+9. Account check: has a book in this niche been blocked recently? If yes, do not submit.
+If any answer is NO or unknown, the book is NOT ready. Say so plainly.
+
+## KDP Terms and Conditions (kdp.amazon.com/terms-and-conditions, updated October 21, 2026)
+The binding agreement behind every rule above. Key points:
+- **One account only.** Accurate legal name, address, tax and payment details, kept up to date. If Amazon terminates an account you must not open a new one; royalties through a new account are not owed (4.2, 5.4.8).
+- **Account security:** you are responsible for everything done in your account; do not let others use it or use theirs (4.3).
+- **Content must comply when submitted.** If you find it does not, unpublish it or republish a compliant version (5.1.2). No advertising or promotional content inside books (5.1.2).
+- **Amazon may reject any book at its sole discretion** and may ask for proof of rights; answer accurately and promptly (5.1.3). Amazon may edit metadata, descriptions, images or remove cover art (5.1.2).
+- **Rights warranties:** you must hold all rights before delivery; nothing may infringe copyright, trademark, publicity or privacy rights; you must not manipulate or misuse KDP. You indemnify Amazon for breaches (5.8).
+- **Royalties at risk:** for a breach of warranties or Content Guidelines, Amazon owes no royalties for that book and can claw back paid ones; on termination for breach, unpaid royalties are forfeited; fraud or manipulation lets Amazon withhold permanently (5.4.8).
+- **Royalties are paid about 60 days after month-end**; list price changes take effect within 5 business days (5.3.1, 5.4.2). Payment disputes must be raised within 6 months of the statement (5.4.7).
+- **Withdrawal:** unpublish with 5 business days notice; prior buyers keep access (5.1.4).
+- **Confidentiality:** do not publicly disclose your communications with Amazon or KDP sales data without permission (7). Keep KDP emails and sales numbers out of public repos, posts and guides.
+- **KDP Select:** the eBook (and any substantially similar book) must be exclusive in digital format for each 90-day term; auto-renews unless you opt out; up to 5 free-promotion days per 90 days; public domain or non-exclusive content cannot enroll; manipulated reads forfeit royalties (Addendum A).
+- **Pre-orders:** up to 365 days ahead; lowering the price during pre-order can lower the price charged to earlier pre-orders (Addendum B).
+- Terms can change; changes to royalties or grant of rights take effect 30 days after notice (2.2). Disputes go to binding arbitration (10.1).
+
 ## Amazon trademarks and badges (KDP Trademark Usage Guidelines, G9WES4WJAC3GUVSV)
 Applies to covers, book images, marketing, the Amazon detail page, your website and ads.
 - **Never put Amazon logos or trademarks on the cover or any book image** (or anything confusingly similar) without Amazon's approval. This includes the words AMAZON, PRIME and KINDLE, the Amazon Smile design, and badges such as "Amazon's Choice", "Best Seller" and "Top Seller". Do not write "Kindle Edition" or "Best Seller" on a cover.
@@ -140,3 +229,7 @@ Applies to covers, book images, marketing, the Amazon detail page, your website 
 4. If rejected, reply to KDP politely and briefly (one-sentence apology, accept, ask what is allowed); never resubmit the same content in a new package.
 5. Proofread before submitting: read it aloud or use text-to-speech, or take a break and re-read. Run spellcheck and then check by eye.
 6. Mark any guideline from a third-party site as unverified and check the KDP page before applying it.
+7. Content first, format second: before any formatting work, judge whether the book has enough unique, original, valuable content to satisfy a buyer. If not, stop and say so. Passing the technical specs does not mean the book will be accepted.
+8. Keep a record of blocked titles and why; never repeat the pattern that caused one.
+9. Run the Mandatory pre-submission gate before saying "ready to publish", and never call a book "worth publishing" without weighing the account's block history.
+10. Read the live KDP help page (in a browser if available) when a rule matters; help pages change.
