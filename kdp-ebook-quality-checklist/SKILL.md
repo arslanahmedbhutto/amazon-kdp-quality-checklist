@@ -5,7 +5,7 @@ description: "Use when creating, formatting or reviewing a Kindle eBook or paper
 
 # KDP eBook Quality Checklist
 
-Sources read: KDP Guide to Kindle Content Quality (G200952510), Content Guidelines (G200672390), eBook Manuscript Formatting Guide (G200645680), Paperback Submission Guidelines (G201857950), Book setup (G202172740), Timelines (G202173620), ISBN and Imprint (G201834170), Trademark Usage (G9WES4WJAC3GUVSV), Metadata Guidelines for Books (G201097560), IP Rights FAQ (G200672400), Bonus Content (G202018960), KDP Categories (G200652170), Low-Content Books (GGE5T76TWKA85DJM), Create a Paperback Cover (G201953020), Fix Paperback and Hardcover Formatting Issues (G201834260), all at kdp.amazon.com/en_US/help/topic/<id>. Third-party guides (a SellerSprite article; a Medium "13 step guide" that could not be opened and was known only from a short summary) are marked "verify": KDP pages are authoritative. Re-check the live KDP page if a decision is borderline, since rules change.
+Sources read: KDP Guide to Kindle Content Quality (G200952510), Content Guidelines (G200672390), eBook Manuscript Formatting Guide (G200645680), Paperback Submission Guidelines (G201857950), Book setup (G202172740), Timelines (G202173620), ISBN and Imprint (G201834170), Trademark Usage (G9WES4WJAC3GUVSV), Metadata Guidelines for Books (G201097560), IP Rights FAQ (G200672400), Bonus Content (G202018960), KDP Categories (G200652170), Low-Content Books (GGE5T76TWKA85DJM), Create a Paperback Cover (G201953020), Fix Paperback and Hardcover Formatting Issues (G201834260), Groundwood Paper (G99WKT9FARBGHBJF), Cover Studio (GZCSY2RL5G699Y4D), all at kdp.amazon.com/en_US/help/topic/<id>. Third-party guides (a SellerSprite article; a Medium "13 step guide" that could not be opened and was known only from a short summary) are marked "verify": KDP pages are authoritative. Re-check the live KDP page if a decision is borderline, since rules change.
 
 ## Step 1: Is the book suited to Kindle at all?
 Kindle is a reflowable, text-first format. These are NOT suited and may be rejected or removed:
@@ -98,7 +98,7 @@ Always: keep original, add depth, avoid thin 30-short-item books if possible.
 - Page count: minimum 24; KDP rounds up to an even number. Maximums depend on ink, paper and trim (for example B&W white paper: 24 to 828 for most 5 x 8 to 8 x 10 sizes; 24 to 590 for 8.5 x 8.5 and 8.5 x 11).
 - Inside (gutter) margin by pages: 24-150 = 0.375 in; 151-300 = 0.5; 301-500 = 0.625; 501-700 = 0.75; 701-828 = 0.875. Outside margin at least 0.25 in without bleed, at least 0.375 in with bleed.
 - Bleed is 0.125 in. Bleed interior PDF = trim size +0.125 in wide and +0.25 in tall. Cover width = bleed + back + spine + front + bleed; cover height = bleed + trim height + bleed.
-- Spine width per page: white 0.002252 in, cream 0.0025, groundwood 0.00235, color 0.002347. Spine text only above 79 pages, with at least 0.0625 in clearance from the spine edges. Keep anything you do not want trimmed at least 0.25 in from the outside edge. One continuous flattened cover image with fonts embedded.
+- Spine width per page: white 0.002252 in, cream 0.0025, groundwood 0.00235, premium color 0.002347, standard color 0.002252. Spine text only above 79 pages, with at least 0.0625 in clearance from the spine edges. Keep anything you do not want trimmed at least 0.25 in from the outside edge. One continuous flattened cover image with fonts embedded.
 - Barcode: you may supply one or leave the space; KDP places one on the back cover if you do not.
 - Common failures: unflattened layers, locked files, special characters in file names, crop marks, missing pages or excessive blank pages, no title on the front cover, missing barcode space, wrong pagination.
 - Order a proof copy before publishing a print book (third-party advice, verify).
@@ -175,6 +175,21 @@ Timelines (estimates):
 ### IP rights (G200672400)
 - You must hold publishing rights for everything uploaded; uploading content you do not have rights to can mean rejection, removal, account impact and loss of royalties. A copyright page does not prove rights. KDP may ask for documentation and usually replies within 5 business days.
 - One account only: if a book was published through another KDP account, close or merge that account.
+
+### Groundwood paper (G99WKT9FARBGHBJF)
+- A third paper option beside white and cream, for black-and-white paperbacks in all trim sizes; higher opacity and textured feel suit novels and text-heavy books. Eligible books show a green leaf banner on the Bookshelf.
+- NOT for heavy ink coverage (coloring books, image-heavy pages): ink can show through, and KDP may switch the paper to white or cream.
+- Printing cost per page is about 5% lower than white or cream (black and white). Spine per page: groundwood 0.00235 in. Books over 350 pages (from cream) or 525 pages (from white) need a cover spine update when switching.
+- Do not copy Amazon's environmental claim about groundwood into your description, cover or interior.
+- Switching paper on a live book: Edit Paperback Content > Print Options; status goes In Review > Publishing > Live. A proof ordered right after a change may come from older inventory.
+### Cover Studio (GZCSY2RL5G699Y4D)
+- KDP's free in-browser cover tool (replacing Cover Creator, rolling out in stages): 50+ genre templates, stock images pre-licensed for commercial use on the cover, layers, live Checks panel. Launch from Bookshelf > ... > Edit book content > Book Cover > Launch Cover Studio.
+- Print covers include front, spine and back, with spine width calculated automatically. eBook covers are front only, 1600 x 2560 px recommended.
+- Images: 300 DPI recommended; **below 200 DPI is not accepted**. Upload JPG, PNG or TIFF. Paperback and hardcover need 0.125 in bleed on all sides.
+- Backgrounds and images must extend to every edge of the canvas. An image that stops at the trim line or the safe zone leaves a white border and the cover can be rejected.
+- Keep critical content inside the red dotted safe zone. All text at least 7 pt (Auto-fix available). Spine text only with at least 79 pages (80 in Cover Creator/Studio per the cover guide).
+- Checks panel: Errors block submission; Warnings allow submission but the cover may be rejected in review, so fix every warning.
+- No auto-save: use Save as draft. Not available on kdp.amazon.co.jp, and some languages are unsupported.
 
 ## Account-risk rules
 - After ANY block, do not submit another book in the same niche or with the same kind of content for several weeks. Change direction.

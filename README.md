@@ -34,7 +34,7 @@ Every rule here is summarized from Amazon KDP's own help pages and Terms and Con
 | 8. Listing and pricing | Form fields, royalties, ISBN, weekly submission limits |
 | Setup and timelines | ISBN and imprint rules, review times, what locks after publishing |
 | Trademarks and badges | "Available at Amazon" badge rules |
-| KDP Help Center rules | Metadata, reading ages, low-content vs activity books, bonus content, paperback covers, print review fixes, IP rights |
+| KDP Help Center rules | Metadata, reading ages, low-content vs activity books, bonus content, paperback covers, Cover Studio, groundwood paper, print review fixes, IP rights |
 | Terms and Conditions | One account, rights warranties, royalties at risk, confidentiality, KDP Select |
 | Account-risk rules | What to do after a rejection |
 | Pre-submission gate | 9 yes/no checks before calling a book ready |
@@ -86,6 +86,8 @@ KDP help topics summarized (check the live page at `kdp.amazon.com/en_US/help/to
 | KDP Categories | G200652170 |
 | Low-Content Books | GGE5T76TWKA85DJM |
 | Create a Paperback Cover | G201953020 |
+| Groundwood Paper | G99WKT9FARBGHBJF |
+| Cover Studio | GZCSY2RL5G699Y4D |
 | Fix Paperback and Hardcover Formatting Issues | G201834260 |
 | KDP Terms and Conditions | kdp.amazon.com/terms-and-conditions |
 
